@@ -1,0 +1,4 @@
+# Static HTML site: no framework, no dependencies, no build step.
+# The site lives in MizanBase_V1/, so Netlify publishes that folder as-is.
+[build]
+  publish = "MizanBase_V1"
